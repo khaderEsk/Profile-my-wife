@@ -17,7 +17,7 @@ className="relative flex items-center justify-center"
 <motion.div
   initial={{ opacity: 0 }}
   animate={{ opacity: 1, transition: { delay: 2.4, duration: 0.4 , ease: "easeInOut" } }}
-  className="w-[298px] h-[298px] xl:w-[498px] xl:h-[498px] -translate-x-[15%] mix-blend-lighten absolute"
+  className="w-[250px] h-[250px] xl:w-[450px] xl:h-[498px] -translate-x-[15%] mix-blend-lighten absolute"
 >
   <Image
     src="/assets/rawan4.jpg"
